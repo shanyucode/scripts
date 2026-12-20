@@ -47,7 +47,7 @@ curl -fsSL https://raw.githubusercontent.com/shanyucode/scripts/master/shanvps.s
 7. 设置系统时区为 `Asia/Shanghai`
 8. 自动优化 DNS（兼容 `systemd-resolved` 软链接，国内 `223.5.5.5` / `183.60.83.19`，海外 `1.1.1.1` / `8.8.8.8`）
 9. 设置网络为 IPv4 优先
-10. 安装基础工具（`docker`、`wget`、`sudo`、`tar`、`unzip`、`socat`、`btop`、`nano`、`vim`）
+10. 安装基础工具（`docker`、`wget`、`sudo`、`tar`、`unzip`、`socat`、`btop`、`htop`、`vim`）
 11. 开启 BBR + FQ 并内置 Linux 内核网络参数自适应调优（统一写入 `/etc/sysctl.d/99-shanvps-optimize.conf`）
 
 ### 命令行美化快捷键（启用选项 6 → 8 后）

@@ -1072,7 +1072,7 @@ one_click_tuning() {
 	echo -e "7. 设置时区到 ${gl_huang}Asia/Shanghai${gl_bai}"
 	echo -e "8. 自动优化 DNS 地址（${gl_huang}海外: 1.1.1.1/8.8.8.8  国内: 223.5.5.5${gl_bai}）"
 	echo -e "9. 设置网络为 ${gl_huang}IPv4 优先${gl_bai}"
-	echo -e "10. 安装基础工具（${gl_huang}docker wget sudo tar unzip socat btop nano vim${gl_bai}）"
+	echo -e "10. 安装基础工具（${gl_huang}docker wget sudo tar unzip socat btop htop vim${gl_bai}）"
 	echo -e "11. 开启 ${gl_huang}BBR${gl_bai} 与 Linux 内核网络参数自适应调优"
 	echo "------------------------------------------------"
 	read -e -p "确定开始一键调优吗？(Y/N): " choice
@@ -1122,10 +1122,10 @@ one_click_tuning() {
 			echo -e "${gl_kjlan}[10/11] 安装基础工具...${gl_bai}"
 			local tool missing_tools=()
 			install_docker || true
-			for tool in wget sudo tar unzip socat btop nano vim; do
+			for tool in wget sudo tar unzip socat btop htop vim; do
 				install "$tool" || true
 			done
-			for tool in docker wget sudo tar unzip socat btop nano vim; do
+			for tool in docker wget sudo tar unzip socat btop htop vim; do
 				command -v "$tool" >/dev/null 2>&1 || missing_tools+=("$tool")
 			done
 			if [ "${#missing_tools[@]}" -gt 0 ]; then
